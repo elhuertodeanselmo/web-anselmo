@@ -14,6 +14,9 @@
   +'radial-gradient(circle at 63px 7px,#4f8a4a 3.2px,transparent 4px) 0 0/84px 12px repeat-x,'
   +'linear-gradient(#5a4a3a,#5a4a3a) 0 3px/100% 1px no-repeat;animation:luces 2.4s ease-in-out infinite alternate}'
   +'@keyframes luces{from{opacity:.75}to{opacity:1}}'
+  +'html.navidad .cab nav a.adv{display:inline-flex!important;align-items:center;gap:4px;color:#7a1f1f;font-weight:700;white-space:nowrap}'
+  +'html.navidad .cab nav a.adv:hover{color:#4d1212}'
+  +'@media(max-width:560px){html.navidad .cab nav .bt.teja.peq{display:none}html.navidad .cab nav a.adv{background:#7a1f1f;color:#fff;border-radius:12px;padding:.55em 1em;font-size:.88rem}}'
   +'#nieve{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}'
   +'@media (prefers-reduced-motion:reduce){html.navidad .cab::after{animation:none}#nieve{display:none}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
