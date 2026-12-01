@@ -6,6 +6,7 @@
   var css=''
   +'html.navidad .franja-nav{display:block}'
   +'.franja-nav{display:none;background:#7a1f1f;color:#fff7ea;text-align:center;font-weight:600;font-size:.95rem;padding:9px 16px;text-decoration:none;letter-spacing:.01em}'
+  +'@media(max-width:560px){.franja-nav .fn-largo{display:none}.franja-nav{font-size:.88rem}}'
   +'.franja-nav b{color:#f3c96b;font-weight:800}.franja-nav:hover{background:#651818}'
   +'html.navidad .cab{border-bottom:0}'
   +'html.navidad .cab::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:12px;pointer-events:none;'
