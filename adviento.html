@@ -310,15 +310,15 @@ footer .pie-cats{margin:14px 0 0;line-height:1.9}footer .pie-cats a{margin:0}
 .adv-cab .sub{font-family:Lora,Georgia,serif;font-style:italic;font-size:1.15rem;color:#eadfcd;max-width:30em;margin:0 auto}
 .adv-hoy{margin:22px auto 0;display:inline-block;background:rgba(243,201,107,.15);border:1px solid rgba(243,201,107,.5);color:#f3c96b;font-weight:600;border-radius:999px;padding:8px 18px}
 .adv-hoy:empty{display:none}
-.puertas{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:172px;grid-auto-flow:dense;gap:14px;padding:18px;border-radius:28px;
+.puertas{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:140px;grid-auto-flow:dense;gap:14px;padding:18px;border-radius:28px;
 background:radial-gradient(ellipse at 50% 0%,#3a4a6b 0%,#1f2a40 60%,#161e2e 100%);box-shadow:inset 0 0 0 6px #5a3b22,inset 0 0 0 9px #c9a25a,0 20px 50px rgba(30,20,10,.25)}
-@media(max-width:900px){.puertas{grid-template-columns:repeat(4,1fr);grid-auto-rows:150px}}
-@media(max-width:560px){.puertas{grid-template-columns:repeat(3,1fr);grid-auto-rows:128px;gap:10px;padding:12px;border-radius:20px}}
-.puerta.ancha{grid-column:span 2}.puerta.grande{grid-column:span 2;grid-row:span 2}
+@media(max-width:900px){.puertas{grid-template-columns:repeat(4,1fr);grid-auto-rows:165px}}
+@media(max-width:560px){.puertas{grid-template-columns:repeat(3,1fr);grid-auto-rows:95px;gap:10px;padding:12px;border-radius:20px}}
+.puerta.alta{grid-row:span 2}
 .puerta{position:relative;border:0;padding:0;font:inherit;cursor:pointer;background:none;perspective:900px;border-radius:12px}
 .puerta:focus-visible{outline:3px solid #f3c96b;outline-offset:3px}
 .puerta .fondo{position:absolute;inset:0;z-index:0;isolation:isolate;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#fbf3e4,#efdcbc);box-shadow:inset 0 3px 14px rgba(60,30,10,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#5a3b22}
-.puerta .fondo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.puerta .fondo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#1b1712}
 .puerta .fondo .emo{font-size:2.3rem;line-height:1}.puerta.grande .fondo .emo{font-size:3.6rem}
 .puerta .fondo small{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
 .puerta .fondo .n2{position:absolute;left:8px;bottom:6px;font-family:Lora,Georgia,serif;font-weight:700;font-size:1rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
@@ -332,7 +332,7 @@ background:radial-gradient(circle at 10% 100%,#fff 7px,transparent 8px) 0 0/22px
 .puerta.grande .lazo{width:60px}
 .puerta .placa{position:absolute;left:10px;top:16px;min-width:40px;height:40px;padding:0 6px;border-radius:20px;background:#fff8ec;color:#7a1f1f;font-family:Lora,Georgia,serif;font-weight:700;font-size:1.35rem;line-height:40px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 .puerta.grande .placa{min-width:58px;height:58px;line-height:58px;border-radius:29px;font-size:2rem}
-@media(max-width:560px){.puerta .placa{min-width:32px;height:32px;line-height:32px;font-size:1.05rem;left:7px;top:13px}.puerta .lazo{width:30px}}
+@media(max-width:560px){.puerta .placa{min-width:30px;height:30px;line-height:30px;font-size:1rem;left:7px;top:12px}.puerta .lazo{width:26px}.puerta .fondo .emo{font-size:1.8rem}.puerta .fondo small{font-size:.6rem}}
 .puerta .cand{position:absolute;right:8px;bottom:8px;width:18px;height:18px;opacity:.85}
 .puerta.c1{--c:linear-gradient(160deg,#b23a2e,#8a2620)}.puerta.c2{--c:linear-gradient(160deg,#3f7a50,#2a5638)}.puerta.c3{--c:linear-gradient(160deg,#a0703f,#764c27)}.puerta.c4{--c:linear-gradient(160deg,#3d5a8a,#2a3f66)}
 .puerta.disp .hoja{box-shadow:inset 0 0 0 3px rgba(255,255,255,.08),0 0 0 2px #f3c96b,0 6px 14px rgba(0,0,0,.35)}
@@ -361,8 +361,8 @@ background:radial-gradient(circle at 10% 100%,#fff 7px,transparent 8px) 0 0/22px
 .adv-caja h2{font-size:1.6rem;margin:.35em 0 .5em}
 .adv-caja p{margin:.5em 0}
 .adv-caja .cita{font-family:Lora,Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.35}
-.adv-caja video,.adv-caja .felic{display:block;width:min(100%,300px);margin:6px auto 12px;border-radius:16px;background:#000}
-.adv-caja .felic{width:min(100%,320px);background:none}
+.adv-caja video,.adv-caja .felic{display:block;width:auto;max-width:100%;height:min(58vh,520px);aspect-ratio:9/16;object-fit:contain;margin:6px auto 12px;border-radius:16px;background:#000}
+.adv-caja .felic{aspect-ratio:4/5;background:none}
 .adv-caja .resp{display:none;font-family:Lora,Georgia,serif;font-weight:700;font-size:1.4rem;color:var(--teja);margin-top:12px}
 .adv-caja .resp.ver{display:block}
 .adv-caja .mas{font-size:.92rem;margin-top:16px;padding-top:14px;border-top:1px solid var(--linea)}
@@ -387,7 +387,6 @@ background:radial-gradient(circle at 10% 100%,#fff 7px,transparent 8px) 0 0/22px
 </div></section>
 
 <section class="sec"><div class="ancho">
-  <div class="adv-dia" id="adv-dia" hidden><div class="mini"><span id="adv-dia-n"></span></div><div><h2 id="adv-dia-t"></h2><p id="adv-dia-s"></p></div><button class="bt teja flecha" type="button" id="adv-dia-b">Abrir la puerta de hoy </button></div>
   <div class="puertas" id="puertas"></div>
   <p class="adv-nota">Las puertas se abren a partir de su día (hora de España). Las que ya hayas abierto quedan marcadas en este móvil u ordenador.</p>
 </div></section>
@@ -501,24 +500,19 @@ background:radial-gradient(circle at 10% 100%,#fff 7px,transparent 8px) 0 0/22px
   if(diaHoy)hoyTxt.textContent='Hoy se abre la puerta '+diaHoy;
   else if(h.year===2026&&h.month<12)hoyTxt.textContent='La primera puerta se abre el 1 de diciembre';
   var cont=document.getElementById('puertas');
-  var ORDEN=[7,24,15,2,19,11,1,22,9,13,4,17,20,6,14,3,10,23,8,16,12,5,21,18];
-  var TAM={24:'grande',1:'ancha',17:'ancha',6:'ancha'};
+  var ORDEN=[12,17,18,23,5,6,11,4,13,1,7,22,24,16,10,20,21,14,3,2,9,15,8,19];
+  var TAM={1:'alta',6:'alta',12:'alta',17:'alta',22:'alta',24:'alta'};
   var LAZO='<svg class="lazo" viewBox="0 0 40 26"><path d="M20 13C14 3 4 2 4 9s10 7 16 4zM20 13c6-10 16-11 16-4s-10 7-16 4z" fill="#f3c96b" stroke="#b8862e" stroke-width="1.2"/><path d="M20 13l-6 12M20 13l6 12" stroke="#e0b557" stroke-width="3"/><circle cx="20" cy="13" r="3.5" fill="#e0b557" stroke="#b8862e"/></svg>';
   var botones={};
   ORDEN.forEach(function(n,i){var d=P[n-1],b=document.createElement('button');b.type='button';
     b.className='puerta c'+((i%4)+1)+(TAM[n]?' '+TAM[n]:'');botones[n]=b;
-    var dentro=/<video/.test(d[3])?'<img src="videos/adviento/puerta-'+(n<10?'0':'')+n+'.jpg" alt="" loading="lazy"><span class="n2">'+n+'</span>':'<span class="emo">'+d[0]+'</span><small>'+d[1]+'</small><span class="n2" style="color:#7a1f1f;text-shadow:none">'+n+'</span>';
+    var dentro=/felicitacion/.test(d[3])?'<img src="img/navidad/felicitacion-anselmo.jpg" alt="" loading="lazy"><span class="n2">'+n+'</span>':/<video/.test(d[3])?'<img src="videos/adviento/puerta-'+(n<10?'0':'')+n+'.jpg" alt="" loading="lazy"><span class="n2">'+n+'</span>':'<span class="emo">'+d[0]+'</span><small>'+d[1]+'</small><span class="n2" style="color:#7a1f1f;text-shadow:none">'+n+'</span>';
     var ab=abierta(n);
     b.innerHTML='<span class="fondo">'+dentro+'</span><span class="hoja"><span class="placa">'+n+'</span>'+LAZO+(ab?'':CAND)+'</span>';
     if(!ab){b.classList.add('cerr');b.setAttribute('aria-label','Puerta '+n+', cerrada hasta el '+n+' de diciembre')}
     else{b.setAttribute('aria-label','Puerta '+n+': '+d[1]);if(vistas[n])b.classList.add('vista');else b.classList.add('disp')}
     if(n===diaHoy&&!vistas[n])b.classList.add('hoy');
     b.addEventListener('click',function(){abrir(n,b)});cont.appendChild(b)});
-  if(diaHoy){var dd=document.getElementById('adv-dia');dd.hidden=false;
-    document.getElementById('adv-dia-n').textContent=diaHoy;
-    document.getElementById('adv-dia-t').textContent='Puerta de hoy: '+diaHoy+' de diciembre';
-    document.getElementById('adv-dia-s').textContent='Hoy toca '+P[diaHoy-1][1].toLowerCase()+'. ¡Ábrela, zagal!';
-    document.getElementById('adv-dia-b').addEventListener('click',function(){var b=botones[diaHoy];b.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){abrir(diaHoy,b)},450)})}
   var modal=document.getElementById('adv-modal'),caja=document.getElementById('adv-cont'),aviso=document.getElementById('adv-aviso'),t;
   function avisar(txt){aviso.textContent=txt;aviso.classList.add('ver');clearTimeout(t);t=setTimeout(function(){aviso.classList.remove('ver')},2600)}
   function abrir(n,b){
